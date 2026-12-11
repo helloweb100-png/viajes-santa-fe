@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Viajes Santa Fe | Agencia de viajes en Guadalupe, N.L. · Paquetes, lunas de miel y cruceros</title>
+<meta name="description" content="Agencia de viajes en Guadalupe, Nuevo León. Paquetes vacacionales, lunas de miel, cruceros, hospedaje, traslados, renta de autos y tours. Cotiza por WhatsApp.">
+<meta name="theme-color" content="#FFF7EA">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Viajes Santa Fe">
+<meta property="og:title" content="Viajes Santa Fe | El viaje que imaginas ya tiene salida">
+<meta property="og:description" content="Paquetes vacacionales, lunas de miel, cruceros, hospedaje, traslados, renta de autos y tours, armados a tu medida desde Guadalupe, N.L.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1794586824954-a52bcbfe7e43?auto=format&fit=crop&w=1200&h=630&q=75">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Viajes Santa Fe | Agencia de viajes en Guadalupe, N.L.">
+<meta name="twitter:description" content="Cuéntanos a dónde quieres ir y nosotros hacemos el resto. Cotiza por WhatsApp.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1794586824954-a52bcbfe7e43?auto=format&fit=crop&w=1200&h=630&q=75">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='14' height='14' rx='5' fill='%23FF6B00'/%3E%3Crect x='17' y='1' width='14' height='14' rx='3' fill='%23FFC20E'/%3E%3Crect x='1' y='17' width='14' height='14' rx='3' fill='%23F2490F'/%3E%3Crect x='17' y='17' width='14' height='14' rx='5' fill='%23FF7F1A'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+<script defer src="script.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  "name": "Viajes Santa Fe",
+  "description": "Agencia de viajes en Guadalupe, Nuevo León: paquetes vacacionales, viajes de negocio y de placer, lunas de miel, cruceros, hospedaje, traslados, renta de autos y tours.",
+  "telephone": "+52 811 324 6181",
+  "image": "https://images.unsplash.com/photo-1794586824954-a52bcbfe7e43?auto=format&fit=crop&w=1200&h=630&q=75",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Eloy Cavazos 2629, L19, Plaza Contry Ote.",
+    "addressLocality": "Guadalupe",
+    "addressRegion": "Nuevo León",
+    "addressCountry": "MX"
+  },
+  "areaServed": "Guadalupe, Monterrey y zona metropolitana"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"¿Cómo pido una cotización?","acceptedAnswer":{"@type":"Answer","text":"Escríbenos por WhatsApp o pasa a la agencia en Plaza Contry, en Guadalupe, N.L. Cuéntanos destino, fechas y con quién viajas, y armamos tu plan."} },
+    {"@type":"Question","name":"¿Qué servicios manejan?","acceptedAnswer":{"@type":"Answer","text":"Paquetes vacacionales, viajes de negocio, viajes de placer, lunas de miel, cruceros, hospedaje, traslados, renta de autos y tours."} },
+    {"@type":"Question","name":"¿Pueden armar un viaje a mi medida?","acceptedAnswer":{"@type":"Answer","text":"Sí. Armamos paquetes vacacionales, viajes de placer, de negocio y de luna de miel según lo que tú quieras vivir."} },
+    {"@type":"Question","name":"¿Organizan lunas de miel?","acceptedAnswer":{"@type":"Answer","text":"Sí. Elegimos contigo el escenario, el hospedaje, los traslados y los planes para dos."} },
+    {"@type":"Question","name":"¿Atienden viajes de negocio?","acceptedAnswer":{"@type":"Answer","text":"Sí. Organizamos hospedaje, traslados y renta de autos para tus viajes de trabajo."} }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<!-- ============ CARGADOR «CHECK-IN» ============ -->
+<div id="loader" role="status" aria-label="Cargando Viajes Santa Fe">
+  <span class="pane pn1"></span><span class="pane pn2"></span><span class="pane pn3"></span><span class="pane pn4"></span>
+  <div class="ld-card">
+    <img src="assets/logo.png" alt="Viajes Santa Fe" width="145" height="90">
+    <div class="ld-count"><span id="ldNum">000</span><i> %</i></div>
+    <div class="ld-line">
+      <span class="ld-fill" id="ldFill"></span>
+      <svg class="ld-plane" id="ldPlane" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M2 12l20-9-5 18-5-7-6 2 3-5z" fill="#17110B"/></svg>
+    </div>
+    <p>Preparando tu viaje…</p>
+  </div>
+</div>
+
+<!-- ============ ENCABEZADO ============ -->
+<header class="site-header" id="top">
+  <div class="hd-in">
+    <a class="brand" href="#inicio" aria-label="Viajes Santa Fe, ir al inicio"><img src="assets/logo.png" alt="Viajes Santa Fe" width="145" height="90"></a>
+    <nav class="nav-d" aria-label="Principal">
+      <a href="#tipos">Tipos de viaje</a>
+      <a href="#destinos">Destinos</a>
+      <a href="#lunas-de-miel">Lunas de miel</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Cómo trabajamos</a>
+      <a href="#visitanos">Visítanos</a>
+    </nav>
+    <div class="hd-r">
+      <a class="btn btn-sm btn-naranja" data-mag data-wa="Hola, quiero cotizar mi próximo viaje." href="#contacto">Quiero mi viaje</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="hd-prog" aria-hidden="true"><i id="hdBar"></i><svg id="hdPlane" viewBox="0 0 24 24" width="18" height="18"><path d="M2 12l20-9-5 18-5-7-6 2 3-5z" fill="#17110B"/></svg></div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <span class="mp mp1"></span><span class="mp mp2"></span><span class="mp mp3"></span><span class="mp mp4"></span>
+  <nav class="menu-nav" aria-label="Menú móvil">
+    <a href="#tipos">Tipos de viaje</a>
+    <a href="#destinos">Destinos</a>
+    <a href="#lunas-de-miel">Lunas de miel</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#proceso">Cómo trabajamos</a>
+    <a href="#visitanos">Visítanos</a>
+    <a href="#contacto" class="menu-cta">Quiero mi viaje →</a>
+  </nav>
+</div>
+
+<main id="contenido">
+
+<!-- ============ HERO «LA VENTANA» ============ -->
+<section class="hero" id="inicio" aria-labelledby="h1">
+  <div class="hero-bg" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span>
+    <svg class="globe" viewBox="0 0 400 400" fill="none" stroke="#FF6B00" stroke-opacity=".28" stroke-width="1.2">
+      <circle cx="200" cy="200" r="190"/>
+      <ellipse class="mer" cx="200" cy="200" rx="190" ry="190" style="--dl:0s"/>
+      <ellipse class="mer" cx="200" cy="200" rx="190" ry="190" style="--dl:-1.7s"/>
+      <ellipse class="mer" cx="200" cy="200" rx="190" ry="190" style="--dl:-3.4s"/>
+      <ellipse class="mer" cx="200" cy="200" rx="190" ry="190" style="--dl:-5.1s"/>
+      <ellipse class="mer" cx="200" cy="200" rx="190" ry="190" style="--dl:-6.8s"/>
+      <ellipse class="mer" cx="200" cy="200" rx="190" ry="190" style="--dl:-8.5s"/>
+      <ellipse class="mer" cx="200" cy="200" rx="190" ry="190" style="--dl:-10.2s"/>
+      <ellipse cx="200" cy="80" rx="147" ry="16"/>
+      <ellipse cx="200" cy="140" rx="180" ry="20"/>
+      <ellipse cx="200" cy="200" rx="190" ry="22"/>
+      <ellipse cx="200" cy="260" rx="180" ry="20"/>
+      <ellipse cx="200" cy="320" rx="147" ry="16"/>
+    </svg>
+    <canvas id="dust"></canvas>
+  </div>
+
+  <div class="hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow"><span class="mini4" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Agencia de viajes · Guadalupe, N.L.</p>
+      <h1 id="h1">
+        <span class="ln"><span style="--i:0">El viaje que</span></span>
+        <span class="ln"><span style="--i:1">imaginas</span></span>
+        <span class="ln"><span style="--i:2"><em class="marker"><b>ya tiene</b> <b class="sal">salida</b><svg viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 11 C 60 3, 120 16, 180 8 S 270 6, 296 10"/></svg></em>.</span></span>
+      </h1>
+      <p class="hero-sub">Paquetes vacacionales, lunas de miel, cruceros, hospedaje, traslados, renta de autos y tours, armados a tu medida desde la primera idea hasta el regreso. Cuéntanos a dónde quieres ir y nosotros hacemos el resto.</p>
+      <div class="hero-cta">
+        <a class="btn btn-naranja btn-lg" data-mag data-wa="Hola, quiero mi próximo viaje. ¿Me ayudan a planearlo?" href="#contacto"><span>Quiero mi próximo viaje</span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M2 12l20-9-5 18-5-7-6 2 3-5z" fill="currentColor"/></svg></a>
+        <a class="btn btn-linea btn-lg" data-mag href="#destinos"><span>Ver a dónde ir</span><svg class="down" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 4v15m0 0l-6-6m6 6l6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+
+    <div class="ventana-wrap">
+      <div class="ventana" id="ventana">
+        <div class="panel p1" data-a="CUN · Cancún" data-b="ROM · Roma">
+          <img class="ph on" src="https://images.unsplash.com/photo-1630252421399-ddde79af47b3?auto=format&fit=crop&w=900&q=75" alt="Playa de Cancún vista desde el aire, con mar turquesa" width="900" height="900" fetchpriority="high">
+          <img class="ph" data-src="https://images.unsplash.com/photo-1663143050642-69240b347b2b?auto=format&fit=crop&w=900&q=75" alt="Calles y monumentos históricos de Roma" width="900" height="900">
+          <span class="wipe"></span><span class="tag">CUN · Cancún</span>
+        </div>
+        <div class="panel p2" data-a="JTR · Santorini" data-b="TYO · Japón">
+          <img class="ph on" src="https://images.unsplash.com/photo-1783442828255-cd8ea1f13750?auto=format&fit=crop&w=900&q=75" alt="Casas blancas con domos azules en Santorini" width="900" height="900">
+          <img class="ph" data-src="https://images.unsplash.com/photo-1783082210918-5f5293e7e4ed?auto=format&fit=crop&w=900&q=75" alt="Castillo y paisaje tradicional de Japón" width="900" height="900">
+          <span class="wipe"></span><span class="tag">JTR · Santorini</span>
+        </div>
+        <div class="panel p3" data-a="SJD · Los Cabos" data-b="SJD · Los Cabos">
+          <img class="ph on" src="https://images.unsplash.com/photo-1794586824954-a52bcbfe7e43?auto=format&fit=crop&w=800&q=60" alt="El Arco de Cabo San Lucas frente al mar" width="900" height="900">
+          <img class="ph" data-src="https://images.unsplash.com/photo-1763846927786-2dabfffaa264?auto=format&fit=crop&w=900&q=75" alt="Atardecer sobre el mar en Los Cabos" width="900" height="900">
+          <span class="wipe"></span><span class="tag">SJD · Los Cabos</span>
+        </div>
+        <div class="panel p4" data-a="CRU · Cruceros" data-b="LAS · Las Vegas">
+          <img class="ph on" src="https://images.unsplash.com/photo-1554254648-2d58a1bc3fd5?auto=format&fit=crop&w=900&q=75" alt="Crucero navegando al atardecer" width="900" height="900">
+          <img class="ph" data-src="https://images.unsplash.com/photo-1581351721010-8cf859cb14a4?auto=format&fit=crop&w=900&q=75" alt="Las Vegas iluminada de noche" width="900" height="900">
+          <span class="wipe"></span><span class="tag">CRU · Cruceros</span>
+        </div>
+        <svg class="ruta" viewBox="0 0 400 400" aria-hidden="true">
+          <path id="rutaP" d="M10 380 C 120 300, 150 80, 390 20" fill="none" stroke="#FF6B00" stroke-width="2.5" stroke-dasharray="2 10" stroke-linecap="round"/>
+          <circle r="4" fill="#FF6B00" opacity=".5"><animateMotion dur="9s" begin="-0.5s" repeatCount="indefinite"><mpath href="#rutaP"/></animateMotion></circle>
+          <circle r="3" fill="#FF6B00" opacity=".3"><animateMotion dur="9s" begin="-0.9s" repeatCount="indefinite"><mpath href="#rutaP"/></animateMotion></circle>
+          <circle r="2" fill="#FF6B00" opacity=".15"><animateMotion dur="9s" begin="-1.3s" repeatCount="indefinite"><mpath href="#rutaP"/></animateMotion></circle>
+          <g><path d="M-12 0 L10 -9 L5 0 L10 9 Z" fill="#17110B" stroke="#FFF7EA" stroke-width="2" stroke-linejoin="round"/><animateMotion dur="9s" repeatCount="indefinite" rotate="auto"><mpath href="#rutaP"/></animateMotion></g>
+        </svg>
+        <span class="chip-f cf1">Hospedaje</span><span class="chip-f cf2">Traslados</span><span class="chip-f cf3">Tours</span>
+      </div>
+    </div>
+
+    <div class="board-wrap">
+      <div class="board" aria-live="off">
+        <span class="board-lab">PRÓXIMA SALIDA</span>
+        <div class="cells" id="cells" aria-hidden="true">CANCÚN</div>
+        <span class="sr-only">Destinos en nuestra ventana: Cancún, Los Cabos, Mazatlán, Puerto Vallarta, Huatulco, Las Vegas, Orlando, Santorini, Roma, París, Venecia, Praga y Japón.</span>
+      </div>
+    </div>
+  </div>
+  <a class="scroll-hint" href="#cinta" aria-label="Desliza para seguir"><span>Desliza</span><i></i></a>
+</section>
+
+<!-- ============ S1 CINTA ============ -->
+<section class="cinta" id="cinta" aria-label="Destinos en nuestra ventana">
+  <div class="cinta-row r1" aria-hidden="true"><div class="cinta-in" data-dir="-1">
+    <span>CANCÚN</span><i class="sep"></i><span>LOS CABOS</span><i class="sep"></i><span>MAZATLÁN</span><i class="sep"></i><span>PUERTO VALLARTA</span><i class="sep"></i><span>HUATULCO</span><i class="sep"></i><span>LAS VEGAS</span><i class="sep"></i><span>ORLANDO</span><i class="sep"></i><span>SANTORINI</span><i class="sep"></i><span>ROMA</span><i class="sep"></i><span>PARÍS</span><i class="sep"></i><span>VENECIA</span><i class="sep"></i><span>PRAGA</span><i class="sep"></i><span>JAPÓN</span><i class="sep"></i>
+    <span>CANCÚN</span><i class="sep"></i><span>LOS CABOS</span><i class="sep"></i><span>MAZATLÁN</span><i class="sep"></i><span>PUERTO VALLARTA</span><i class="sep"></i><span>HUATULCO</span><i class="sep"></i><span>LAS VEGAS</span><i class="sep"></i><span>ORLANDO</span><i class="sep"></i><span>SANTORINI</span><i class="sep"></i><span>ROMA</span><i class="sep"></i><span>PARÍS</span><i class="sep"></i><span>VENECIA</span><i class="sep"></i><span>PRAGA</span><i class="sep"></i><span>JAPÓN</span><i class="sep"></i>
+  </div></div>
+  <div class="cinta-row r2" aria-hidden="true"><div class="cinta-in" data-dir="1">
+    <span>JAPÓN</span><i class="sep"></i><span>PRAGA</span><i class="sep"></i><span>VENECIA</span><i class="sep"></i><span>PARÍS</span><i class="sep"></i><span>ROMA</span><i class="sep"></i><span>SANTORINI</span><i class="sep"></i><span>ORLANDO</span><i class="sep"></i><span>LAS VEGAS</span><i class="sep"></i><span>HUATULCO</span><i class="sep"></i><span>PUERTO VALLARTA</span><i class="sep"></i><span>MAZATLÁN</span><i class="sep"></i><span>LOS CABOS</span><i class="sep"></i><span>CANCÚN</span><i class="sep"></i>
+    <span>JAPÓN</span><i class="sep"></i><span>PRAGA</span><i class="sep"></i><span>VENECIA</span><i class="sep"></i><span>PARÍS</span><i class="sep"></i><span>ROMA</span><i class="sep"></i><span>SANTORINI</span><i class="sep"></i><span>ORLANDO</span><i class="sep"></i><span>LAS VEGAS</span><i class="sep"></i><span>HUATULCO</span><i class="sep"></i><span>PUERTO VALLARTA</span><i class="sep"></i><span>MAZATLÁN</span><i class="sep"></i><span>LOS CABOS</span><i class="sep"></i><span>CANCÚN</span><i class="sep"></i>
+  </div></div>
+  <ul class="sr-only"><li>Cancún</li><li>Los Cabos</li><li>Mazatlán</li><li>Puerto Vallarta</li><li>Huatulco</li><li>Las Vegas</li><li>Orlando</li><li>Santorini</li><li>Roma</li><li>París</li><li>Venecia</li><li>Praga</li><li>Japón</li></ul>
+</section>
+
+<!-- ============ S2 MANIFIESTO ============ -->
+<section class="manifiesto" id="manifiesto" aria-labelledby="man-t">
+  <div class="sticky">
+    <span class="sq4" id="sq4" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <div class="man-in">
+      <p class="mono-lab" id="man-t">01 — Nuestra forma de viajar</p>
+      <p class="man-text" id="manText">Un viaje no se improvisa: se <span class="mk">diseña</span>. En Viajes Santa Fe juntamos hospedaje, traslados, tours, renta de autos y cruceros en <span class="mk">un solo plan</span>, para que tú solo pienses en qué maleta llevar.</p>
+      <div class="man-cta" id="manCta"><a class="btn btn-tinta btn-lg" data-mag data-wa="Hola, tengo una idea de viaje y quiero contarles." href="#contacto"><span>Cuéntanos tu idea</span></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S3 TIPOS DE VIAJE ============ -->
+<section class="tipos" id="tipos" aria-labelledby="tipos-t">
+  <div class="sticky">
+    <div class="tipos-head">
+      <div>
+        <p class="mono-lab">02 — Servicios principales</p>
+        <h2 id="tipos-t" data-reveal="mask"><span class="ln"><span style="--i:0">Elige <b>tu salida</b></span></span></h2>
+      </div>
+      <div class="tipos-count" aria-hidden="true"><span id="tCount">01 / 05</span><i><b id="tBar"></b></i></div>
+    </div>
+    <ul class="track" id="track">
+      <li class="pase-li"><article class="pase" data-tilt>
+        <div class="pase-foto fb"><img src="https://images.unsplash.com/photo-1773802467099-1433a349ef1a?auto=format&fit=crop&w=900&q=60" alt="Resort con palmeras frente al mar, ideal para paquetes vacacionales" loading="lazy" width="1200" height="800" data-px><span class="code">VAC</span></div>
+        <div class="pase-perf" aria-hidden="true"></div>
+        <div class="pase-body"><span class="num">01</span><h3>Paquetes vacacionales</h3><p>Hospedaje, traslados y tours en un solo paquete. Tú eliges el destino; nosotros lo dejamos listo.</p><a class="btn btn-naranja btn-sm" data-wa="Hola, me interesa cotizar: paquetes vacacionales." href="#contacto">Cotizar mi paquete</a></div>
+      </article></li>
+      <li class="pase-li"><article class="pase" data-tilt>
+        <div class="pase-foto fb"><img src="https://images.unsplash.com/photo-1581351721010-8cf859cb14a4?auto=format&fit=crop&w=1200&q=75" alt="Las Vegas iluminada de noche, escapada de placer" loading="lazy" width="1200" height="800" data-px><span class="code">PLA</span></div>
+        <div class="pase-perf" aria-hidden="true"></div>
+        <div class="pase-body"><span class="num">02</span><h3>Viajes de placer</h3><p>Escapadas, aniversarios y vacaciones en familia a tu ritmo.</p><a class="btn btn-naranja btn-sm" data-wa="Hola, me interesa cotizar: viajes de placer." href="#contacto">Quiero escaparme</a></div>
+      </article></li>
+      <li class="pase-li"><article class="pase" data-tilt>
+        <div class="pase-foto fb"><img src="https://images.unsplash.com/photo-1593182440709-4b7b56482c55?auto=format&fit=crop&w=1200&q=75" alt="Ala de avión sobre las nubes, viaje de negocios" loading="lazy" width="1200" height="800" data-px><span class="code">NEG</span></div>
+        <div class="pase-perf" aria-hidden="true"></div>
+        <div class="pase-body"><span class="num">03</span><h3>Viajes de negocio</h3><p>Tu viaje de trabajo sin vueltas: hospedaje, traslados y auto listos para que llegues a lo importante.</p><a class="btn btn-naranja btn-sm" data-wa="Hola, me interesa cotizar: viajes de negocio." href="#contacto">Organizar mi viaje de trabajo</a></div>
+      </article></li>
+      <li class="pase-li"><article class="pase" data-tilt>
+        <div class="pase-foto fb"><img src="https://images.unsplash.com/photo-1554254648-2d58a1bc3fd5?auto=format&fit=crop&w=1200&q=75" alt="Crucero navegando al atardecer" loading="lazy" width="1200" height="800" data-px><span class="code">CRU</span></div>
+        <div class="pase-perf" aria-hidden="true"></div>
+        <div class="pase-body"><span class="num">04</span><h3>Cruceros</h3><p>Un hotel que viaja contigo: despierta en un puerto distinto.</p><a class="btn btn-naranja btn-sm" data-wa="Hola, me interesa cotizar: cruceros." href="#contacto">Quiero zarpar</a></div>
+      </article></li>
+      <li class="pase-li"><article class="pase" data-tilt>
+        <div class="pase-foto fb"><img src="https://images.unsplash.com/photo-1769389352460-e0f268c9f6a8?auto=format&fit=crop&w=1200&q=75" alt="Bungalows sobre el agua de día, destino de luna de miel" loading="lazy" width="1200" height="800" data-px><span class="code">LDM</span></div>
+        <div class="pase-perf" aria-hidden="true"></div>
+        <div class="pase-body"><span class="num">05</span><h3>Lunas de miel</h3><p>Su primer viaje como esposos, con cero preocupaciones.</p><a class="btn btn-naranja btn-sm" data-wa="Hola, me interesa cotizar: luna de miel." href="#contacto">Quiero mi luna de miel</a></div>
+      </article></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ S4 LA VENTANA SE ABRE ============ -->
+<section class="abre" id="abre" aria-labelledby="abre-t">
+  <div class="sticky">
+    <div class="foto fb" id="abreFoto"><img src="https://images.unsplash.com/photo-1777928163243-ce6f437c8ac7?auto=format&fit=crop&w=1800&q=75" alt="Atardecer sobre las casas blancas y domos de Santorini" loading="lazy" width="1800" height="1100" id="abreImg"></div>
+    <div class="abre-panels" id="abrePanels" aria-hidden="true"><span class="ap a1"></span><span class="ap a2"></span><span class="ap a3"></span><span class="ap a4"></span><b class="ap-hint">Desliza para abrir la ventana</b></div>
+    <h2 class="abre-t1" id="abre-t">Todo viaje empieza en una ventana.</h2>
+    <div class="abre-t2" id="abreT2">
+      <p>Hoy puede ser el día de elegir dónde despertar mañana.</p>
+      <a class="btn btn-naranja btn-lg" data-mag data-wa="Hola, estoy listo para planear mi viaje." href="#contacto"><span>Estoy listo, vamos a planearlo</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S5 DESTINOS ============ -->
+<section class="destinos sec" id="destinos" aria-labelledby="dest-t">
+  <div class="wrap">
+    <p class="mono-lab" data-reveal>03 — Destinos</p>
+    <h2 id="dest-t" data-reveal="mask"><span class="ln"><span style="--i:0">Destinos para <b>todos</b></span></span><span class="ln"><span style="--i:1">los gustos</span></span></h2>
+    <p class="lead" data-reveal>Playa, ciudad, historia o aventura. Elige uno y te lo cotizamos completo, con todo lo que necesitas para llegar y disfrutarlo.</p>
+    <div class="dest-grid" data-reveal>
+      <ul class="dest-list" id="destList" role="tablist" aria-label="Destinos">
+        <li><button role="tab" aria-selected="true" class="on" data-i="0"><em>01</em><span>Cancún</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14m0 0l-6-6m6 6l-6 6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><i class="bar"></i></button></li>
+        <li><button role="tab" aria-selected="false" data-i="1"><em>02</em><span>Los Cabos</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14m0 0l-6-6m6 6l-6 6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><i class="bar"></i></button></li>
+        <li><button role="tab" aria-selected="false" data-i="2"><em>03</em><span>Las Vegas</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14m0 0l-6-6m6 6l-6 6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><i class="bar"></i></button></li>
+        <li><button role="tab" aria-selected="false" data-i="3"><em>04</em><span>Santorini</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14m0 0l-6-6m6 6l-6 6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><i class="bar"></i></button></li>
+        <li><button role="tab" aria-selected="false" data-i="4"><em>05</em><span>Roma</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14m0 0l-6-6m6 6l-6 6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><i class="bar"></i></button></li>
+        <li><button role="tab" aria-selected="false" data-i="5"><em>06</em><span>Japón</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14m0 0l-6-6m6 6l-6 6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><i class="bar"></i></button></li>
+      </ul>
+      <div class="dest-vis">
+        <div class="dest-frame fb">
+          <div class="dimg on"><img src="https://images.unsplash.com/photo-1630252421399-ddde79af47b3?auto=format&fit=crop&w=1200&q=75" alt="Playa de Cancún con arena blanca y mar turquesa" loading="lazy" width="1200" height="1500"></div>
+          <div class="dimg"><img src="https://images.unsplash.com/photo-1794586824954-a52bcbfe7e43?auto=format&fit=crop&w=800&q=60" alt="El Arco de Cabo San Lucas y el mar" loading="lazy" width="1200" height="1500"></div>
+          <div class="dimg"><img src="https://images.unsplash.com/photo-1581351721010-8cf859cb14a4?auto=format&fit=crop&w=1200&q=75" alt="Las Vegas de noche con sus luces" loading="lazy" width="1200" height="1500"></div>
+          <div class="dimg"><img src="https://images.unsplash.com/photo-1783442828255-cd8ea1f13750?auto=format&fit=crop&w=1200&q=75" alt="Domos azules y casas blancas de Santorini sobre el Egeo" loading="lazy" width="1200" height="1500"></div>
+          <div class="dimg"><img src="https://images.unsplash.com/photo-1663143050642-69240b347b2b?auto=format&fit=crop&w=1200&q=75" alt="Monumentos y calles históricas de Roma" loading="lazy" width="1200" height="1500"></div>
+          <div class="dimg"><img src="https://images.unsplash.com/photo-1783082210918-5f5293e7e4ed?auto=format&fit=crop&w=1200&q=75" alt="Castillo y templos tradicionales de Japón" loading="lazy" width="1200" height="1500"></div>
+        </div>
+        <div class="dest-info">
+          <span class="code" id="dCode">CUN</span>
+          <h3 id="dName">Cancún</h3>
+          <p id="dDesc">Arena blanca, mar turquesa y noches que no quieres que terminen.</p>
+          <a class="btn btn-naranja btn-sm" id="dBtn" data-wa="Hola, quiero cotizar un viaje a Cancún." href="#contacto">Cotizar Cancún</a>
+        </div>
+      </div>
+    </div>
+    <div class="dest-chips" data-reveal>
+      <span class="dc-lab">Y también en nuestra ventana:</span>
+      <span class="dc" style="--d:0s">Mazatlán</span><span class="dc" style="--d:.6s">Puerto Vallarta</span><span class="dc" style="--d:1.2s">Huatulco</span><span class="dc" style="--d:.3s">Orlando</span><span class="dc" style="--d:.9s">París</span><span class="dc" style="--d:1.5s">Venecia</span><span class="dc" style="--d:.45s">Praga</span><span class="dc" style="--d:1.05s">Pisa</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S6 LUNAS DE MIEL ============ -->
+<section class="luna sec" id="lunas-de-miel" aria-labelledby="luna-t">
+  <div class="glow-amb" aria-hidden="true"></div>
+  <div class="sparks" id="sparks" aria-hidden="true"></div>
+  <div class="wrap luna-grid">
+    <div class="luna-txt">
+      <p class="mono-lab ya" data-reveal>04 — Lunas de miel</p>
+      <h2 id="luna-t" data-reveal="mask"><span class="ln"><span style="--i:0">Tú di “sí, acepto”.</span></span><span class="ln"><span style="--i:1">Del resto <b>nos encargamos.</b></span></span></h2>
+      <p class="lead" data-reveal>Elegimos contigo el escenario, el hospedaje, los traslados y los planes para dos, para que lo único que tengas que cuidar sea el momento.</p>
+      <ul class="checks" data-reveal>
+        <li><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#FFC20E" stroke-width="1.6"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#FFC20E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hospedaje romántico</li>
+        <li><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#FFC20E" stroke-width="1.6"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#FFC20E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Traslados sin prisas</li>
+        <li><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#FFC20E" stroke-width="1.6"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#FFC20E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Tours para dos</li>
+        <li><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#FFC20E" stroke-width="1.6"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#FFC20E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Cruceros para celebrar</li>
+      </ul>
+      <div class="luna-cta" data-reveal>
+        <a class="btn btn-naranja btn-lg" data-mag data-wa="Hola, quiero mi luna de miel. ¿Me ayudan a planearla?" href="#contacto"><span>Quiero mi luna de miel</span></a>
+        <a class="link-sub" data-wa="Hola, les platico la fecha de nuestra boda para planear la luna de miel." href="#contacto">Platícanos tu fecha</a>
+      </div>
+    </div>
+    <div class="luna-pics">
+      <div class="lp lp1" data-par="70"><div class="lp-in fb"><img src="https://images.unsplash.com/photo-1774442960704-ae246b01f28d?auto=format&fit=crop&w=1200&q=75" alt="Bungalows iluminados de noche sobre el mar" loading="lazy" width="1200" height="1500"></div></div>
+      <div class="lp lp2" data-par="-35"><div class="lp-in fb"><img src="https://images.unsplash.com/photo-1774859524660-d26a3742d04b?auto=format&fit=crop&w=800&q=75" alt="Bote junto a un bungalow en aguas tranquilas" loading="lazy" width="800" height="800"></div></div>
+      <div class="lp lp3" data-par="-15"><div class="lp-in fb"><img src="https://images.unsplash.com/photo-1768737676967-5d340e2f86cc?auto=format&fit=crop&w=800&q=75" alt="Alberca de un resort con vista al mar" loading="lazy" width="800" height="600"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S7 SERVICIOS BENTO ============ -->
+<section class="servicios sec" id="servicios" aria-labelledby="serv-t">
+  <div class="wrap">
+    <p class="mono-lab" data-reveal>05 — Todo en uno</p>
+    <h2 id="serv-t" data-reveal="mask"><span class="ln"><span style="--i:0">Un solo lugar para</span></span><span class="ln"><span style="--i:1"><b>todo tu viaje</b></span></span></h2>
+    <div class="bento">
+      <div class="bt b4" data-reveal><article class="card" data-tilt>
+        <svg class="ill" viewBox="0 0 240 140" aria-hidden="true">
+          <line x1="10" y1="128" x2="230" y2="128" stroke="#17110B" stroke-width="2" stroke-linecap="round"/>
+          <g class="sunrays"><circle cx="200" cy="34" r="12" fill="#FFC20E" stroke="#17110B" stroke-width="2"/><g stroke="#17110B" stroke-width="2" stroke-linecap="round"><path d="M200 12v-6M200 62v-6M178 34h-6M228 34h-6M184 18l-4-4M216 50l4 4M216 18l4-4M184 50l-4 4"/></g></g>
+          <rect x="70" y="24" width="100" height="104" rx="4" fill="#fff" stroke="#17110B" stroke-width="2.5"/>
+          <g stroke="#17110B" stroke-width="1.5">
+            <rect class="vt" style="--k:0" x="84" y="38" width="14" height="16" fill="#F1E2CC"/><rect class="vt" style="--k:3" x="113" y="38" width="14" height="16" fill="#F1E2CC"/><rect class="vt" style="--k:6" x="142" y="38" width="14" height="16" fill="#F1E2CC"/>
+            <rect class="vt" style="--k:4" x="84" y="64" width="14" height="16" fill="#F1E2CC"/><rect class="vt" style="--k:1" x="113" y="64" width="14" height="16" fill="#F1E2CC"/><rect class="vt" style="--k:7" x="142" y="64" width="14" height="16" fill="#F1E2CC"/>
+            <rect class="vt" style="--k:8" x="84" y="90" width="14" height="16" fill="#F1E2CC"/><rect class="vt" style="--k:5" x="113" y="90" width="14" height="16" fill="#F1E2CC"/><rect class="vt" style="--k:2" x="142" y="90" width="14" height="16" fill="#F1E2CC"/>
+          </g>
+          <rect x="108" y="108" width="24" height="20" fill="#FF6B00" stroke="#17110B" stroke-width="2"/>
+          <path d="M60 24h120" stroke="#F2490F" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+        <h3>Hospedaje</h3><p>Hoteles y resorts elegidos según lo que buscas.</p>
+        <a class="lnk" data-wa="Hola, quiero sumar hospedaje a mi viaje." href="#contacto">Sumarlo a mi viaje →</a>
+      </article></div>
+      <div class="bt b2" data-reveal style="--d:.1s"><article class="card" data-tilt>
+        <svg class="ill" viewBox="0 0 240 140" aria-hidden="true">
+          <path d="M0 96 L50 50 L90 84 L130 40 L190 96Z" fill="#FFE7C2"/>
+          <rect x="0" y="96" width="240" height="44" fill="#4A3C2E"/>
+          <line class="road" x1="-20" y1="118" x2="260" y2="118" stroke="#FFF7EA" stroke-width="3" stroke-dasharray="16 14"/>
+          <g class="van">
+            <rect x="78" y="62" width="84" height="38" rx="9" fill="#FFC20E" stroke="#17110B" stroke-width="2.5"/>
+            <rect x="88" y="70" width="22" height="14" rx="3" fill="#fff" stroke="#17110B" stroke-width="2"/><rect x="116" y="70" width="22" height="14" rx="3" fill="#fff" stroke="#17110B" stroke-width="2"/><rect x="144" y="70" width="12" height="14" rx="3" fill="#fff" stroke="#17110B" stroke-width="2"/>
+            <circle cx="100" cy="102" r="9" fill="#17110B"/><circle cx="142" cy="102" r="9" fill="#17110B"/><circle cx="100" cy="102" r="3.5" fill="#FF6B00"/><circle cx="142" cy="102" r="3.5" fill="#FF6B00"/>
+          </g>
+        </svg>
+        <h3>Traslados</h3><p>Que nadie te espere ni tú esperes a nadie.</p>
+        <a class="lnk" data-wa="Hola, quiero sumar traslados a mi viaje." href="#contacto">Sumarlo a mi viaje →</a>
+      </article></div>
+      <div class="bt b2" data-reveal style="--d:.15s"><article class="card" data-tilt>
+        <svg class="ill" viewBox="0 0 240 140" aria-hidden="true">
+          <line x1="0" y1="112" x2="240" y2="112" stroke="#17110B" stroke-width="2"/>
+          <g class="tree t1"><rect x="0" y="82" width="5" height="30" fill="#17110B"/><circle cx="2.5" cy="76" r="14" fill="#FF7F1A" stroke="#17110B" stroke-width="2"/></g>
+          <g class="tree t2"><rect x="0" y="90" width="4" height="22" fill="#17110B"/><circle cx="2" cy="84" r="10" fill="#FFC20E" stroke="#17110B" stroke-width="2"/></g>
+          <g class="key"><circle cx="30" cy="12" r="3" fill="#17110B"/><path d="M30 14v8" stroke="#17110B" stroke-width="2"/><circle cx="30" cy="30" r="8" fill="none" stroke="#17110B" stroke-width="3"/><path d="M30 38v14m0 0h6m-6-6h5" stroke="#17110B" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+          <g><path d="M70 96 L78 74 Q80 68 88 68 H140 Q148 68 154 78 L170 90 Q176 92 176 100 V104 H66 V100 Q66 97 70 96Z" fill="#F2490F" stroke="#17110B" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M90 74 H134 L150 88 H84Z" fill="#fff" stroke="#17110B" stroke-width="2" stroke-linejoin="round"/>
+          <g class="wheel" style="transform-origin:96px 106px"><circle cx="96" cy="106" r="12" fill="#17110B"/><path d="M96 98v16M88 106h16" stroke="#FFC20E" stroke-width="2.5"/></g>
+          <g class="wheel" style="transform-origin:148px 106px"><circle cx="148" cy="106" r="12" fill="#17110B"/><path d="M148 98v16M140 106h16" stroke="#FFC20E" stroke-width="2.5"/></g></g>
+        </svg>
+        <h3>Renta de autos</h3><p>Libertad para moverte a tu ritmo.</p>
+        <a class="lnk" data-wa="Hola, quiero sumar renta de auto a mi viaje." href="#contacto">Sumarlo a mi viaje →</a>
+      </article></div>
+      <div class="bt b4" data-reveal style="--d:.2s"><article class="card" data-tilt>
+        <svg class="ill" viewBox="0 0 240 140" aria-hidden="true">
+          <g><circle cx="64" cy="70" r="46" fill="#fff" stroke="#17110B" stroke-width="2.5"/><circle cx="64" cy="70" r="38" fill="none" stroke="#F1E2CC" stroke-width="2"/>
+          <g stroke="#17110B" stroke-width="2" stroke-linecap="round"><path d="M64 28v6M64 106v6M22 70h6M100 70h6"/></g>
+          <g class="needle" style="transform-origin:64px 70px"><path d="M64 38 L71 70 L64 102 L57 70Z" fill="#fff" stroke="#17110B" stroke-width="2"/><path d="M64 38 L71 70 L57 70Z" fill="#F2490F"/></g>
+          <circle cx="64" cy="70" r="4" fill="#17110B"/></g>
+          <path d="M130 116 C 150 60, 190 110, 214 38" fill="none" stroke="#17110B" stroke-opacity=".35" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/>
+          <path class="draw" pathLength="1" d="M130 116 C 150 60, 190 110, 214 38" fill="none" stroke="#FF6B00" stroke-width="3.5" stroke-linecap="round"/>
+          <g class="pin"><path d="M214 20c-8 0-14 6-14 14 0 10 14 24 14 24s14-14 14-24c0-8-6-14-14-14z" fill="#FFC20E" stroke="#17110B" stroke-width="2.5"/><circle cx="214" cy="34" r="5" fill="#17110B"/></g>
+        </svg>
+        <h3>Tours</h3><p>Conoce lo mejor del destino con quien sabe.</p>
+        <a class="lnk" data-wa="Hola, quiero sumar tours a mi viaje." href="#contacto">Sumarlo a mi viaje →</a>
+      </article></div>
+    </div>
+    <div class="franja" data-reveal>
+      <p>Hospedaje, traslados, autos y tours en un mismo plan, sin que tengas que coordinar nada.</p>
+      <a class="btn btn-tinta btn-lg" data-mag data-wa="Hola, pídanme el paquete completo: hospedaje, traslados, autos y tours." href="#contacto"><span>Pídenos el paquete completo</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S8 PROCESO ============ -->
+<section class="proceso sec" id="proceso" aria-labelledby="proc-t">
+  <div class="wrap">
+    <p class="mono-lab" data-reveal>06 — Cómo trabajamos</p>
+    <h2 id="proc-t" data-reveal="mask"><span class="ln"><span style="--i:0">De la idea a la maleta lista,</span></span><span class="ln"><span style="--i:1">en <b>4 paradas</b></span></span></h2>
+    <div class="proc-list" id="procList">
+      <svg class="proc-svg" id="procSvg" aria-hidden="true" preserveAspectRatio="none"><path id="procBase" stroke="#F1E2CC" stroke-width="3" fill="none" stroke-dasharray="2 8" stroke-linecap="round"/><path id="procDraw" stroke="#FF6B00" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>
+      <svg class="proc-plane" id="procPlane" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M2 12l20-9-5 18-5-7-6 2 3-5z" fill="#17110B"/></svg>
+      <ol>
+        <li class="step" data-reveal="left"><span class="dot">01</span><div class="step-c"><h3>Cuéntanos tu idea</h3><p>Destino, fechas y con quién viajas, por WhatsApp o en la agencia.</p></div></li>
+        <li class="step" data-reveal="right"><span class="dot">02</span><div class="step-c"><h3>Armamos tu plan</h3><p>Hospedaje, traslados, tours, auto o crucero, a tu medida.</p></div></li>
+        <li class="step" data-reveal="left"><span class="dot">03</span><div class="step-c"><h3>Tú eliges, nosotros reservamos</h3><p>Revisas las opciones y decides con calma.</p></div></li>
+        <li class="step" data-reveal="right"><span class="dot">04</span><div class="step-c"><h3>Solo disfruta</h3><p>Haz la maleta.</p></div></li>
+      </ol>
+    </div>
+    <div class="proc-cta" data-reveal><a class="btn btn-naranja btn-lg" data-mag data-wa="Hola, quiero empezar mi plan de viaje." href="#contacto"><span>Empecemos mi plan</span></a></div>
+  </div>
+</section>
+
+<!-- ============ S9 VISÍTANOS ============ -->
+<section class="visita sec" id="visitanos" aria-labelledby="vis-t">
+  <span class="cuad" aria-hidden="true"></span>
+  <div class="wrap vis-grid">
+    <div class="vis-txt">
+      <p class="mono-lab" data-reveal>07 — Visítanos</p>
+      <h2 id="vis-t" data-reveal="mask"><span class="ln"><span style="--i:0">Pasa por tu</span></span><span class="ln"><span style="--i:1"><b>próximo viaje</b></span></span></h2>
+      <address class="addr" data-reveal>
+        <strong>Av. Eloy Cavazos 2629, L19</strong>
+        <span>Plaza Contry Ote. · Col. Mirador de la Silla · Guadalupe, N.L.</span>
+      </address>
+      <div class="horario" data-reveal>
+        <svg class="reloj" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#fff" stroke="#17110B" stroke-width="2.5"/><g stroke="#17110B" stroke-width="2" stroke-linecap="round"><path d="M32 7v5M32 52v5M7 32h5M52 32h5"/></g><line class="h-min" x1="32" y1="32" x2="32" y2="12" stroke="#17110B" stroke-width="2.5" stroke-linecap="round"/><line class="h-hor" x1="32" y1="32" x2="32" y2="20" stroke="#F2490F" stroke-width="3.5" stroke-linecap="round"/><circle cx="32" cy="32" r="3" fill="#17110B"/></svg>
+        <div>
+          <p class="mono-lab">Horario de atención</p>
+          <p class="hrs">10:30 – 15:00 · 16:00 – 19:30</p>
+        </div>
+      </div>
+      <div class="h24" data-reveal aria-hidden="true"><div class="h24-bar"><i class="t1"></i><i class="t2"></i></div><div class="h24-l"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div></div>
+      <div class="vis-cta" data-reveal>
+        <a class="btn btn-naranja btn-lg" data-mag href="https://www.google.com/maps/search/?api=1&query=Av+Eloy+Cavazos+2629+Plaza+Contry+Guadalupe+Nuevo+Leon" target="_blank" rel="noopener"><span>Cómo llegar</span></a>
+        <a class="btn btn-linea btn-lg" data-mag data-wa="Hola, voy en camino a la agencia." href="#contacto"><span>Avísanos que vas en camino</span></a>
+      </div>
+      <p class="fb-l" data-reveal><a href="https://www.facebook.com/search/top?q=Viajes%20Santa%20Fe%20Mty" target="_blank" rel="noopener">Facebook: Viajes Santa Fe Mty</a></p>
+    </div>
+    <div class="vis-map" data-reveal="scale">
+      <iframe title="Mapa de Viajes Santa Fe en Plaza Contry, Guadalupe, N.L." loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Av%20Eloy%20Cavazos%202629%20Plaza%20Contry%20Guadalupe%20Nuevo%20Leon&amp;output=embed"></iframe>
+      <figure class="polaroid"><img src="assets/img/002-logoventana.jpg" alt="Collage de destinos en la ventana de Viajes Santa Fe" width="647" height="478" loading="lazy"><figcaption>Nuestra ventana al mundo</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S10 FAQ ============ -->
+<section class="faq sec" id="faq" aria-labelledby="faq-t">
+  <div class="wrap faq-w">
+    <p class="mono-lab" data-reveal>08 — Preguntas frecuentes</p>
+    <h2 id="faq-t" data-reveal="mask"><span class="ln"><span style="--i:0">Antes de <b>despegar</b></span></span></h2>
+    <div class="faq-list" data-reveal>
+      <details><summary>¿Cómo pido una cotización?<i aria-hidden="true"></i></summary><div class="ans"><div><p>Escríbenos por WhatsApp o pasa a la agencia en Plaza Contry, en Guadalupe, N.L. Cuéntanos destino, fechas y con quién viajas, y armamos tu plan.</p></div></div></details>
+      <details><summary>¿Qué servicios manejan?<i aria-hidden="true"></i></summary><div class="ans"><div><p>Paquetes vacacionales, viajes de negocio, viajes de placer, lunas de miel, cruceros, hospedaje, traslados, renta de autos y tours.</p></div></div></details>
+      <details><summary>¿Pueden armar un viaje a mi medida?<i aria-hidden="true"></i></summary><div class="ans"><div><p>Sí. Armamos paquetes vacacionales, viajes de placer, de negocio y de luna de miel según lo que tú quieras vivir.</p></div></div></details>
+      <details><summary>¿Organizan lunas de miel?<i aria-hidden="true"></i></summary><div class="ans"><div><p>Sí. Elegimos contigo el escenario, el hospedaje, los traslados y los planes para dos.</p></div></div></details>
+      <details><summary>¿Atienden viajes de negocio?<i aria-hidden="true"></i></summary><div class="ans"><div><p>Sí. Organizamos hospedaje, traslados y renta de autos para tus viajes de trabajo.</p></div></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S11 CONTACTO ============ -->
+<section class="contacto sec" id="contacto" aria-labelledby="con-t">
+  <div class="glow-nar" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="mono-lab ya" data-reveal>09 — Contacto</p>
+    <h2 id="con-t" data-reveal="mask"><span class="ln"><span style="--i:0">Tu próximo viaje está</span></span><span class="ln"><span style="--i:1">a <b>un mensaje</b> de distancia.</span></span></h2>
+    <div class="con-grid">
+      <form class="form" id="form" novalidate data-reveal>
+        <div class="fld"><label for="fNombre">Tu nombre</label><input id="fNombre" name="nombre" type="text" autocomplete="name" required aria-describedby="eNombre"><p class="err" id="eNombre" role="alert"></p></div>
+        <fieldset class="fld"><legend>Tipo de viaje</legend>
+          <div class="chips-r" id="tipoChips">
+            <label><input type="radio" name="tipo" value="Vacaciones" required><span>Vacaciones</span></label>
+            <label><input type="radio" name="tipo" value="Luna de miel"><span>Luna de miel</span></label>
+            <label><input type="radio" name="tipo" value="Crucero"><span>Crucero</span></label>
+            <label><input type="radio" name="tipo" value="Negocios"><span>Negocios</span></label>
+            <label><input type="radio" name="tipo" value="Tours, autos u hospedaje"><span>Tours / Autos / Hospedaje</span></label>
+            <label><input type="radio" name="tipo" value="Otro"><span>Otro</span></label>
+          </div><p class="err" id="eTipo" role="alert"></p>
+        </fieldset>
+        <div class="fld"><label for="fDestino">Destino soñado</label><input id="fDestino" name="destino" type="text" list="dlDest" autocomplete="off" placeholder="Cancún, Roma, Japón…">
+          <datalist id="dlDest"><option value="Cancún"><option value="Los Cabos"><option value="Mazatlán"><option value="Puerto Vallarta"><option value="Huatulco"><option value="Las Vegas"><option value="Orlando"><option value="Santorini"><option value="Roma"><option value="París"><option value="Venecia"><option value="Praga"><option value="Japón"><option value="Pisa"></datalist></div>
+        <div class="fld-row">
+          <div class="fld"><label for="fPax">¿Cuántos viajan?</label>
+            <div class="stepper"><button type="button" id="paxM" aria-label="Menos pasajeros">−</button><input id="fPax" name="pax" type="number" min="1" max="20" value="2" inputmode="numeric"><button type="button" id="paxP" aria-label="Más pasajeros">+</button></div></div>
+          <div class="fld"><label for="fMes">Mes aproximado</label><input id="fMes" name="mes" type="month"></div>
+        </div>
+        <div class="fld"><label for="fNotas">Notas</label><textarea id="fNotas" name="notas" rows="3" placeholder="Algo que debamos saber: aniversario, niños, presupuesto…"></textarea></div>
+        <button class="btn btn-naranja btn-lg btn-full" id="fSend" type="submit" data-mag><span>Mándame mi cotización por WhatsApp</span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M2 12l20-9-5 18-5-7-6 2 3-5z" fill="currentColor"/></svg></button>
+        <div class="sin-wa" id="sinWa" hidden><p>Por ahora llámanos al <a href="tel:+528113246181">+52 811 324 6181</a> o pasa a la agencia.</p><a class="btn btn-linea" href="https://www.google.com/maps/search/?api=1&query=Av+Eloy+Cavazos+2629+Plaza+Contry+Guadalupe+Nuevo+Leon" target="_blank" rel="noopener">Ver en Google Maps</a></div>
+      </form>
+
+      <div class="pass-wrap" data-reveal="scale">
+        <div class="pass-float"><div class="pass" id="pass">
+          <div class="pass-main">
+            <div class="pass-top"><img src="assets/logo.png" alt="" width="80" height="50"><span class="mono-lab">Pase de abordar</span></div>
+            <div class="pg"><small>Pasajero</small><b id="pNombre">Tu nombre</b></div>
+            <div class="pg2"><div class="pg"><small>Destino</small><b id="pDestino">A dónde vamos</b></div><div class="pg"><small>Tipo</small><b id="pTipo">—</b></div></div>
+            <div class="pg2"><div class="pg"><small>Pasajeros</small><b id="pPax">2</b></div><div class="pg"><small>Mes</small><b id="pMes">—</b></div></div>
+          </div>
+          <div class="pass-perf" aria-hidden="true"></div>
+          <div class="pass-stub"><div class="barcode" aria-hidden="true"></div><span class="mono-lab">SF · 811 324 6181</span></div>
+          <div class="sello" id="sello" aria-hidden="true">LISTO PARA SALIR</div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S12 CIERRE ============ -->
+<section class="cierre" aria-labelledby="cie-t">
+  <div class="cierre-bg fb"><img src="https://images.unsplash.com/photo-1763846927786-2dabfffaa264?auto=format&fit=crop&w=1800&q=75" alt="Atardecer dorado sobre el mar en Los Cabos" loading="lazy" width="1800" height="1000"></div>
+  <div class="cierre-in" data-reveal>
+    <h2 id="cie-t">El mundo no se va a visitar solo.</h2>
+    <a class="btn btn-amarillo btn-lg" data-mag data-wa="Hola, quiero platicar mi próximo viaje." href="#contacto"><span>Clic aquí y platiquemos tu viaje</span></a>
+  </div>
+</section>
+</main>
+
+<!-- ============ PIE ============ -->
+<footer class="foot">
+  <div class="foot-word" aria-hidden="true"><span class="mini4 big"><i></i><i></i><i></i><i></i></span><b>viajes Santa Fe</b></div>
+  <div class="foot-cols wrap">
+    <div><h3>Contacto</h3><p><a href="tel:+528113246181">+52 811 324 6181</a></p><p>Av. Eloy Cavazos 2629, L19<br>Plaza Contry Ote., Guadalupe, N.L.</p><p>10:30 – 15:00 · 16:00 – 19:30</p></div>
+    <div><h3>Navegación</h3><nav aria-label="Pie"><a href="#tipos">Tipos de viaje</a><a href="#destinos">Destinos</a><a href="#lunas-de-miel">Lunas de miel</a><a href="#servicios">Servicios</a><a href="#proceso">Cómo trabajamos</a><a href="#visitanos">Visítanos</a></nav></div>
+    <div><h3>Síguenos</h3><p><a href="https://www.facebook.com/search/top?q=Viajes%20Santa%20Fe%20Mty" target="_blank" rel="noopener">Facebook: Viajes Santa Fe Mty</a></p><img class="foot-logo" src="assets/logo.png" alt="Viajes Santa Fe" width="145" height="90" loading="lazy"></div>
+  </div>
+  <div class="foot-fly" aria-hidden="true"><i></i><svg viewBox="0 0 24 24" width="22" height="22"><path d="M2 12l20-9-5 18-5-7-6 2 3-5z" fill="#FFC20E"/></svg></div>
+  <div class="foot-bot wrap"><p>© 2026 Viajes Santa Fe. Todos los derechos reservados.</p><a class="up" href="#top" id="up"><span>Volver arriba</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 20V5m0 0l-6 6m6-6l6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</footer>
+
+<!-- ============ WHATSAPP FLOTANTE ============ -->
+<div class="wa-float" id="waFloat">
+  <span class="wa-bubble" id="waBubble">¿Planeamos tu viaje?</span>
+  <a class="wa-btn" id="waBtn" data-wa="Hola, quiero planear un viaje." href="#contacto" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.800 1.500 5.700 1.500 7 0 12.600-5.600 12.600-12.500S23 3 16 3zm0 22.800c-1.800 0-3.600-.5-5.100-1.400l-.4-.2-4.400 1.200 1.200-4.300-.3-.4a10.200 10.200 0 0 1-1.600-5.500C5.400 9.800 10.200 5.200 16 5.200s10.600 4.600 10.600 10.300S21.800 25.800 16 25.800zm5.800-7.600c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.600 8.600 0 0 1-4.300-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400s-1 1-1 2.400 1 2.800 1.200 3c.1.200 2 3.100 4.900 4.300 1.800.8 2.500.8 3.400.7.600-.1 1.900-.8 2.200-1.500s.3-1.400.2-1.500-.3-.2-.6-.4z"/></svg></a>
+</div>
+
+<noscript><style>#loader{display:none!important}</style></noscript>
+</body>
+</html>
